@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:f2c811&height=160&section=header&text=Superstore+Sales+%26+Performance+Dashboard&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Power+BI+Project&descAlignY=60&descSize=16" width="100%" alt="Superstore Sales & Performance Dashboard" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/superstore-sales-performance-powerbi/main/assets/banner.svg" width="100%" alt="superstore-sales-performance-powerbi - animated banner" />
 
 <div align="center">
 
