@@ -1,38 +1,36 @@
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/superstore-sales-performance-powerbi/main/assets/header.svg" width="100%" alt="superstore-sales-performance-powerbi - animated header" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/superstore-sales-performance-powerbi/design-preview/assets/header.svg" width="100%" alt="Superstore receipt-style header" />
 
-<div align="center">
+```text
+==================================================
+                SUPERSTORE · POWER BI
+             SALES & PERFORMANCE RECEIPT
+==================================================
+  OVERVIEW
+    A dashboard tracking $2.30M in sales and
+    $286.40K in profit across 9,994 orders,
+    by shipping mode, region and category.
+--------------------------------------------------
+  LINE ITEMS
+    Data cleaning in Power Query ......... OK
+    Star schema data model ............... OK
+    DAX KPIs ............................. OK
+    Slicers .............................. OK
+    Decomposition Tree deep dives ........ OK
+--------------------------------------------------
+  TENDERED WITH
+    Power BI · Power Query · DAX · Star schema
+==================================================
+```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2DD4BF&center=true&vCenter=true&width=560&lines=%242.30M+in+sales;%24286.40K+in+profit;9%2C994+orders;By+shipping+mode%2C+region+and+category)](https://github.com/Asmaa-zaher/superstore-sales-performance-powerbi)
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/superstore-sales-performance-powerbi/design-preview/assets/divider.svg" width="100%" alt="" />
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-</div>
-
-## 🏬 The storefront
-
-A dashboard tracking **$2.30M in sales** and **$286.40K in profit** across **9,994 orders**, broken down by shipping mode, region and category.
-
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/superstore-sales-performance-powerbi/main/assets/divider.svg" width="100%" alt="" />
-
-## 🧱 What I built
-
-- Data cleaning in Power Query
-- Star schema data model
-- DAX KPIs
-- Slicers
-- Decomposition Tree for deep dives
-
-## 🛒 Aisle of tools
-
-`Power BI` `Power Query` `DAX` `Star schema`
-
-## 🖼️ Dashboard preview
+## Dashboard preview
 
 <!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
 > 🖼️ Dashboard images coming soon.
 
-## 👤 About the author
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/superstore-sales-performance-powerbi/design-preview/assets/divider.svg" width="100%" alt="" />
 
-Built by [Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More projects on my [GitHub profile](https://github.com/Asmaa-zaher).
+## Receipt issued by
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:2c5364,100:0f2027&height=80&section=footer" width="100%" alt="" />
+[Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More projects on her [GitHub profile](https://github.com/Asmaa-zaher).
